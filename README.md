@@ -21,3 +21,4 @@ cd mobile/dockformer
 flutter pub get
 flutter run
 ```
+
