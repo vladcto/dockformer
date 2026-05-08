@@ -105,4 +105,3 @@ class AuthCubit extends Cubit<AuthState> {
     if (state is AuthError) emit(const AuthUnauthenticated());
   }
 }
-

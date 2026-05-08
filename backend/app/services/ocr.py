@@ -120,4 +120,3 @@ def get_ocr() -> OCR:
         oem=s.ocr_oem,
         min_side_px=s.ocr_min_side_px,
     )
-

@@ -97,4 +97,3 @@ class OpenRouterClient:
         if not isinstance(parsed, dict):
             raise LLMError(f"LLM returned non-object JSON: {type(parsed).__name__}")
         return parsed
-
